@@ -1,5 +1,3 @@
-## Exclusion Power GUI: how to define an unrelated pedigree as the true pedigree
-
 The exclusion power GUI allows you to use an *unrelated* pedigree as the True
 pedigree for the exclusion power calculations. To use it
 
